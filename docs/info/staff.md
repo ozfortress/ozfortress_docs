@@ -29,7 +29,7 @@ As mentioned in our competitive league rulesets, League Administrators in tandem
 | Sixes | [Matty](https://ozfortress.com/users/705) | [@au_matty](https://discordapp.com/users/83546438386061312) |  
 | Highlander | [indy and her jones](https://ozfortress.com/users/1874) | [@indyandherjones](https://discordapp.com/users/221542616557289472) |
 | Highlander | [woozy](https://ozfortress.com/users/4054) | [@moonkittyx.](https://discordapp.com/users/757143916553306142) |
-| Highlander | [Pulse](https://ozfortress.com/users/4915) | [@bigpulsey](https://discordapp.com/users/134543404460802048) |
+| Highlander | [noemie](https://ozfortress.com/users/3964) | [@ithasbeenages](https://discordapp.com/users/913985714604093511) |
 
 ## New Player Experience Team
 Our New Player Experience Team was formed to help us further bridge the gap between competitive TF2 and the casual community. Good chance, if we're running team drives, icebreakers or cups, these guys are involved!
