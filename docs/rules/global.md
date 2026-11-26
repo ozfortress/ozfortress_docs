@@ -536,7 +536,7 @@ When a League Administrator is required to step in to solve a mercenary dispute,
 A player who is completely unrestricted in a division below that in which a match is being played should be approved without any restrictions. If a team is concerned about the impact of such a player, team captains are encouraged to contact their Division Administrators through the [Team Captain Discord](/rules/global/#72-team-captain-discord).
 
 #### 6.2.3. Contesting Mercenary Denials
-If two reasonable mercenaries are denied, you may contact your Division Administrators through the [Team Captain Discord](/rules/global/#72-team-captain-discord).
+If two reasonable mercenaries are denied, you may contact your Division Administrators through the [Team Captain Discord](/rules/global/#72-team-captain-discord). Admins have final discretion when it comes to fielding mercenaries.
 
 #### 6.2.4. Mercenary Class Locking
 **Teams may lock mercenaries to specific classes**. Unless mercenaries have been explicitly locked to a class, they can play any class of their choosing. **Any class locks placed on mercenaries must be stated in the match thread.**
